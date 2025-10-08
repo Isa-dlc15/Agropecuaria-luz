@@ -1,0 +1,96 @@
+:root{
+    --color-primerio: #104911;
+    --color-segundario: #548c2f;
+    --color-primertexto: #000;
+    --negro-transparente: #0000007e;
+    --color-segundotexto: #fff;
+    --color-fondo2: #d4a373;
+    --color-fondo1: #faedcd; 
+    --color-card: #ffd449;
+    --sobra: 0 6px 20px rgb (255, 212, 73, 0.99);
+    --radio: 7px;
+    --ancho-max: 1100px;
+    --esp: 16PX;
+    --fuente: 'Segoe UI',Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+    background-image: url(Imagenes/a.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    font-family: var(--fuente);
+}
+
+.parent {
+    background-color: var(--negro-transparente);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    gap: 8px;
+    width: 700px;
+    height: 620px;
+    margin-top: 30px;
+    border-radius: var(--radio);
+}
+    
+.div1 {
+    grid-column: span 2 / span 2;
+    display: flex;
+    justify-content: center;
+}
+
+.div1 h3{
+    font-weight: 500;
+    font-size: 30px;
+    color: var(--color-segundotexto);
+}
+
+.div2 {
+    grid-row: span 3 / span 3;
+    grid-row-start: 2;
+    display: grid;
+    place-items: center
+}
+
+.div3 {
+    grid-row: span 3 / span 3;
+    grid-row-start: 2;
+    display: grid;
+    place-items: center
+}
+
+.div2 input,
+.div3 input,
+.div3 select{
+    width: 270px;
+    height: 25px;
+    padding: 5px 7px;
+    border-radius: var(--radio);
+    border: none;
+}
+
+.div4 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-row-start: 5;
+    text-align: center;
+    color: #fff;
+}
+
+.div4 button{
+    width: 80%;
+    padding: 8px;
+    border-radius: var(--radio);
+    background-color: #4a90e2;
+    color: var(--color-segundotexto);
+    font-weight: 600;
+    border: none;
+    margin: 8px 10px;
+}
+        
+button a{
+    text-decoration: none;
+    color: #fff;
+}

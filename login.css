@@ -1,0 +1,90 @@
+:root{
+    --color-primerio: #104911;
+    --color-segundario: #548c2f;
+    --color-primertexto: #000;
+    --negro-transparente: #0000007e;
+    --color-segundotexto: #fff;
+    --color-fondo2: #d4a373;
+    --color-fondo1: #faedcd; 
+    --color-card: #ffd449;
+    --sobra: 0 6px 20px rgb (255, 212, 73, 0.99);
+    --radio: 7px;
+    --ancho-max: 1100px;
+    --esp: 16PX;
+    --fuente: 'Segoe UI',Verdana, Geneva, Tahoma, sans-serif;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-image: url(Imagenes/b.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.formulario{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--negro-transparente);
+    border-radius: var(--radio);
+    width: 500px;
+    height: 550px;
+    margin-top: 50px;
+}
+
+.formulario h4{
+    font-family: var(--fuente);
+    font-size: 35px;
+    color: var(--color-segundotexto);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form input{
+    width: 350px;
+    height: 20px;
+    padding: 7px;
+    border: 0 solid;
+    border-radius: var(--radio);
+    margin: 10px 0;
+}
+
+form a{
+    color: #fff;
+}
+
+form a p{
+    text-align: right;
+    color: var(--color-segundotexto);
+}
+
+form p{
+    color: var(--color-segundotexto);
+    text-align: center;
+    font-size: 17px;
+}
+
+form button{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 15px 0;
+}
+
+button a{
+    text-decoration: none;
+}

@@ -1,0 +1,91 @@
+:root{
+    --color-primerio: #104911;
+    --color-segundario: #548c2f;
+    --color-primertexto: #000;
+    --negro-transparente: #0000007e;
+    --color-segundotexto: #fff;
+    --color-fondo2: #d4a373;
+    --color-fondo1: #faedcd; 
+    --color-card: #ffd449;
+    --sobra: 0 6px 20px rgb (255, 212, 73, 0.99);
+    --radio: 7px;
+    --ancho-max: 1100px;
+    --esp: 16PX;
+    --fuente: 'Segoe UI',Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+    font-family: var(--fuente);
+}
+
+#contenedor{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%)
+}
+
+form{
+    width: 800px;
+    border-radius: var(--radio);
+    border: 1px solid;
+}
+
+h6{
+    font-weight: 300;
+    text-align: center;
+    font-size: 25px;
+    margin: 75px 0 0 0;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 8px;
+    /* padding: 20px 0 20px 0; */
+}
+
+.parent input{
+    width: 90%;
+    border-radius: var(--radio);
+    padding: 12px 15px;
+    border: 1px solid;
+    margin: 10px 0;
+}
+    
+.div1 {
+    grid-row: span 2 / span 2;
+}
+
+.div2 {
+    grid-row: span 2 / span 2;
+}
+
+.div2 select{
+    width: 100%;
+    border-radius: var(--radio);
+    padding: 11px 15px;
+    border: 1px solid;
+    margin: 10px 0;
+}
+
+.div2 button{
+    width: 49%;
+    padding: 12px 0;
+    border-radius: var(--radio);
+    border: 1px solid;
+}
+
+.div1,
+.div2{
+    padding: 45px;
+}
+
+#btn-cancelar{
+    background-color: rgb(254, 89, 89);
+}
+
+#btn-registrar{
+    background-color: rgb(100, 100, 253);
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="registro.css">
+    <title>Registro de Usuario</title>
+</head>
+<body> 
+        <div class="parent">
+        <div class="div1">
+            <h3>Registro</h3>
+        </div>
+        <div class="div2">
+            <input type="email" name="email" id="email" placeholder="Ingrese su correo electrónico" required>
+            <input type="email" name="confirm-email" id="confirm-email" placeholder="Confirme su correo" required>
+            <input type="password" name="password" id="password" placeholder="Ingrese su contraseña" required>
+            <input type="password" name="confirm-password" id="confirm-password" placeholder="Confirme su contraseña" required>
+            <input type="tel" name="phone" id="phone" placeholder="Número telefónico">
+        </div>
+        <div class="div3">
+            <input type="text" name="firstname" id="firstname" placeholder="Nombres" required>
+            <input type="text" name="lastname" id="lastname" placeholder="Apellidos" required>
+            <input type="text" name="username" id="username" placeholder="Nombre de Usuario" required>
+            <input type="text" name="address" id="address" placeholder="Dirección">
+            <select name="gender" id="gender">
+                <option value="" disabled selected>Seleccione su género</option>
+                <option value="masculino">Masculino</option>
+                <option value="femenino">Femenino</option>
+                <option value="otro">Otro</option>
+                <option value="prefiero-no-decir">Prefiero no decir</option>
+            </select>
+        </div>
+        <div class="div4">
+            <div class="checkbox-container">
+                <input type="checkbox" name="terminos-y-condiciones" id="terminos-y-condiciones">
+                <label for="terminos-y-condiciones">Acepto términos y condiciones</label>
+            </div>
+            <button id="btn-registro">Registrarse</button>
+            <p>------------------------------- O -------------------------------</p>
+            <button id="btn-login"><a href="login.html">Iniciar sesión</a></button>
+        </div>
+        <div id="mensaje" style="display: none;"></div>
+    </div>
+    <script src="../scripts/registro.js"></script>
+</body>
+</html>

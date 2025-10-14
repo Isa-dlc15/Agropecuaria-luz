@@ -1,0 +1,272 @@
+:root{
+    --color-primerio: #104911;
+    --color-segundario: #548c2f;
+    --color-primertexto: #000;
+    --negro-transparente: #0000007e;
+    --color-segundotexto: #fff;
+    --color-fondo2: #d4a373;
+    --color-fondo1: #faedcd; 
+    --color-card: #ffd449;
+    --sobra: 0 6px 20px rgb (255, 212, 73, 0.99);
+    --radio: 7px;
+    --ancho-max: 1100px;
+    --esp: 16PX;
+    --fuente: 'Segoe UI',Verdana, Geneva, Tahoma, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(../Imagenes/a.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: var(--fuente);
+    padding: 20px;
+}
+
+.parent {
+    background-color: var(--negro-transparente);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto auto auto auto;
+    gap: 8px;
+    width: 90%;
+    max-width: 700px;
+    height: auto;
+    min-height: 620px;
+    margin-top: 30px;
+    border-radius: var(--radio);
+    padding: 20px;
+}
+    
+.div1 {
+    grid-column: span 2 / span 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.div1 h3{
+    font-weight: 500;
+    font-size: 30px;
+    color: var(--color-segundotexto);
+}
+
+.div2 {
+    grid-column: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+.div3 {
+    grid-column: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+.div2 input,
+.div3 input,
+.div3 select{
+    width: 100%;
+    max-width: 270px;
+    height: 35px;
+    padding: 5px 10px;
+    border-radius: var(--radio);
+    border: none;
+    font-size: 14px;
+}
+
+.div3 select {
+    cursor: pointer;
+}
+
+.div4 {
+    grid-column: span 2 / span 2;
+    text-align: center;
+    color: #fff;
+    padding: 20px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.checkbox-container input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.checkbox-container label {
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.div4 p {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.div4 button{
+    width: 80%;
+    max-width: 400px;
+    padding: 12px;
+    border-radius: var(--radio);
+    background-color: #4a90e2;
+    color: var(--color-segundotexto);
+    font-weight: 600;
+    border: none;
+    margin: 5px 0;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.div4 button:hover {
+    background-color: #357abd;
+}
+
+.div4 button:active {
+    transform: scale(0.98);
+}
+
+#btn-login {
+    background-color: #5cb85c;
+}
+
+#btn-login:hover {
+    background-color: #4cae4c;
+}
+        
+button a{
+    text-decoration: none;
+    color: #fff;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* RESPONSIVE - MÓVILES PEQUEÑOS */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .parent {
+        grid-template-columns: 1fr;
+        width: 95%;
+        padding: 15px;
+        margin-top: 10px;
+        gap: 15px;
+    }
+
+    .div1 h3 {
+        font-size: 24px;
+    }
+
+    .div2,
+    .div3 {
+        grid-column: 1;
+        padding: 5px;
+    }
+
+    .div2 input,
+    .div3 input,
+    .div3 select {
+        max-width: 100%;
+        height: 40px;
+        font-size: 16px;
+    }
+
+    .div4 {
+        padding: 15px 5px;
+    }
+
+    .div4 button {
+        width: 100%;
+        padding: 14px;
+        font-size: 15px;
+    }
+
+    .div4 p {
+        font-size: 12px;
+    }
+
+    .checkbox-container {
+        flex-direction: row;
+        justify-content: center;
+        text-align: left;
+    }
+
+    .checkbox-container label {
+        font-size: 13px;
+    }
+}
+
+/* RESPONSIVE - TABLETS */
+@media (min-width: 601px) and (max-width: 768px) {
+    .parent {
+        width: 90%;
+        max-width: 600px;
+        padding: 20px;
+    }
+
+    .div1 h3 {
+        font-size: 28px;
+    }
+
+    .div2 input,
+    .div3 input,
+    .div3 select {
+        max-width: 240px;
+        height: 38px;
+    }
+
+    .div4 button {
+        width: 90%;
+        font-size: 15px;
+    }
+}
+
+/* RESPONSIVE - TABLETS GRANDES */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .parent {
+        max-width: 650px;
+    }
+}
+
+/* RESPONSIVE - DESKTOP */
+@media (min-width: 1025px) {
+    body {
+        padding: 0;
+    }
+
+    .parent {
+        margin-top: 30px;
+    }
+}

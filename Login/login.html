@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <title>Agropecuaria Luz</title>
+</head>
+<body>
+    <div class="contenedor">
+        <div class="formulario">
+            <form id="formLogin">
+                <h4>Iniciar sesión</h4>
+                <input type="email" id="correo" placeholder="Ingrese su correo electrónico" required><br>
+                <input type="password" id="contrasena" placeholder="Ingrese su contraseña" required><br>
+                <p><a href="#">Olvidé mi contraseña</a></p>
+                <button type="submit">Iniciar sesión</button><br>
+                <p>--------------------------- o ---------------------------</p>
+                <button type="button" id="registrarse" onclick="window.location.href='registro.html'">Registrarse</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../scripts/validacion.js"></script>
+</body>
+</html>
